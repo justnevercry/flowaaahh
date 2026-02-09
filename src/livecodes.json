@@ -1,0 +1,32 @@
+{
+  "title": "Flower 3",
+  "description": "",
+  "head": "<meta charset=\"UTF-8\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />",
+  "htmlAttrs": "lang=\"en\" class=\"\"",
+  "tags": [],
+  "activeEditor": "markup",
+  "markup": {
+    "language": "html",
+    "content": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>Beautiful Message</title>\n    <style>\n        body {\n            background-color: #F6F0D7; /* background color */\n            display: flex;\n            flex-direction: column;\n            justify-content: center; /* vertical center */\n            align-items: center; /* horizontal center */\n            height: 100vh; /* full viewport height */\n            margin: 0;\n            font-family: 'Pacifico', cursive, sans-serif;\n            color: #9CAB84; /* text color */\n            padding: 20px;\n            text-align: center;\n        }\n        .emoji {\n            font-size: 8em; /* larger flower */\n            margin-bottom: 5px; /* smaller space */\n            filter: saturate(75%);\n            opacity: 0;\n            transform: scale(0.5);\n            animation: fadeGrow 2s forwards;\n            cursor: pointer; /* cursor pointer on hover for click */\n            transition: transform 0.3s ease; /* smooth transition for hover effect */\n        }\n        /* Enlarge the flower on hover */\n        .emoji:hover {\n            transform: scale(1.2);\n        }\n        @keyframes fadeGrow {\n            0% {\n                opacity: 0;\n                transform: scale(0.5);\n            }\n            100% {\n                opacity: 1;\n                transform: scale(1);\n            }\n        }\n        p {\n            font-size: 1.2em; /* smaller text */\n            line-height: 1.2; /* tighter line spacing */\n            opacity: 0;\n            animation: fadeInText 2s forwards 2s; /* delay to start after emoji animation */\n        }\n        @keyframes fadeInText {\n            to {\n                opacity: 1;\n            }\n        }\n    </style>\n    <!-- Link to Google Fonts for a different cursive font -->\n    <link href=\"https://fonts.googleapis.com/css2?family=Pacifico&display=swap\" rel=\"stylesheet\" />\n</head>\n<body>\n    <div class=\"emoji\" onclick=\"window.location.href='https://justnevercry.github.io/meowmeow/'\">🌸</div>\n    <p>You're as beautiful as a blooming flower in spring.</p>\n</body>\n</html>"
+  },
+  "style": {
+    "language": "css",
+    "content": ""
+  },
+  "script": {
+    "language": "javascript",
+    "content": ""
+  },
+  "stylesheets": [],
+  "scripts": [],
+  "cssPreset": "",
+  "processors": [],
+  "customSettings": {},
+  "imports": {},
+  "types": {},
+  "tests": {
+    "language": "typescript",
+    "content": ""
+  },
+  "version": "48"
+}
